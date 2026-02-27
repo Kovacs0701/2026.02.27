@@ -1,0 +1,249 @@
+/* Alap reset és betűtípusok */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f5f7fa;
+  color: #2d3748;
+  line-height: 1.6;
+}
+
+/* Fejléc */
+.header {
+  background: linear-gradient(135deg, #1e40af 0%, #3b82f6 100%);
+  color: white;
+  padding: 1.5rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.header div {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.header h1 {
+  font-size: 1.8rem;
+  margin: 0;
+}
+
+.header nav {
+  display: flex;
+  gap: 2rem;
+}
+
+.header a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 1.1rem;
+  transition: all 0.25s ease;
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+}
+
+.header a:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+  transform: translateY(-2px);
+}
+
+/* Lábléc */
+.footer {
+  background-color: #1e293b;
+  color: #cbd5e1;
+  text-align: center;
+  padding: 2rem 1rem;
+  margin-top: 3rem;
+  font-size: 0.95rem;
+}
+
+.footer img {
+  height: 40px;
+  margin-top: 0.8rem;
+  opacity: 0.7;
+}
+
+/* Kártyák - autók listája */
+.cars-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1.8rem;
+  padding: 2.5rem 2rem;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.card {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+  transition: all 0.3s ease;
+  display: flex;
+  flex-direction: column;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.18);
+}
+
+.card h2 {
+  padding: 1.4rem 1.4rem 0.6rem;
+  font-size: 1.4rem;
+  color: #1e40af;
+}
+
+.card p {
+  padding: 0 1.4rem 1.2rem;
+  color: #4b5563;
+  font-size: 1.05rem;
+}
+
+.button {
+  display: block;
+  background: #3b82f6;
+  color: white;
+  text-align: center;
+  padding: 0.9rem;
+  text-decoration: none;
+  font-weight: 600;
+  margin: 0 1.4rem 1.4rem;
+  border-radius: 8px;
+  transition: all 0.25s ease;
+}
+
+.button:hover {
+  background: #2563eb;
+  transform: translateY(-2px);
+}
+
+/* Új kölcsönzés űrlap */
+.rental-form {
+  max-width: 520px;
+  margin: 3rem auto;
+  padding: 2.5rem;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.rental-form label {
+  display: block;
+  margin: 1.2rem 0 0.5rem;
+  font-weight: 600;
+  color: #374151;
+}
+
+.rental-form input {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  font-size: 1rem;
+  transition: border-color 0.2s;
+}
+
+.rental-form input:focus {
+  outline: none;
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.2);
+}
+
+.rental-form button {
+  margin-top: 2rem;
+  width: 100%;
+  padding: 1rem;
+  background: #1e40af;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.rental-form button:hover {
+  background: #1e3a8a;
+}
+
+/* Kölcsönzések lista + szűrő */
+.rentals-list {
+  max-width: 900px;
+  margin: 2.5rem auto;
+  padding: 0 1.5rem;
+}
+
+.rentals-list label {
+  display: block;
+  margin-bottom: 0.8rem;
+  font-weight: 600;
+}
+
+.rentals-list input {
+  width: 100%;
+  max-width: 400px;
+  padding: 0.7rem 1rem;
+  margin-bottom: 2rem;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  font-size: 1rem;
+}
+
+.rentals-list .card {
+  margin-bottom: 1.5rem;
+}
+
+.rentals-list .card p {
+  padding: 0.8rem 1.4rem;
+  margin: 0;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+.rentals-list .card p:first-child {
+  font-weight: 600;
+  background: #eff6ff;
+  border-radius: 12px 12px 0 0;
+}
+
+/* Main tartalom */
+main {
+  min-height: calc(100vh - 180px);
+  padding: 1rem;
+}
+
+/* Reszponzivitás */
+@media (max-width: 768px) {
+  .header {
+    flex-direction: column;
+    gap: 1.2rem;
+    padding: 1.2rem;
+  }
+
+  .header nav {
+    flex-direction: column;
+    gap: 0.8rem;
+    text-align: center;
+  }
+
+  .cars-list {
+    grid-template-columns: 1fr;
+    padding: 1.5rem;
+  }
+
+  .rental-form {
+    margin: 1.5rem;
+    padding: 1.8rem;
+  }
+}
